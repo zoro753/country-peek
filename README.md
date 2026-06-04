@@ -6,7 +6,13 @@ A React application to search for countries, browse basic information, and explo
 
 - Vite + React scaffold
 - React Router with Home, country detail placeholder, Favourites placeholder, and 404 routes
-- Header navigation and Home page with controlled search input (API integration in Part 2)
+- Header navigation and Home page with controlled search input
+
+## Part 2 — API integration and country cards
+
+- Live search against the [RestCountries API](https://restcountries.com/) with 400ms debounce
+- Loading and error states on the Home page
+- Responsive grid of `CountryCard` components (flag, name, population, region, capital)
 
 ## Development
 
